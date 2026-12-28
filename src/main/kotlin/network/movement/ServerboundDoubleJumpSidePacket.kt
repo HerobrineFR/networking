@@ -8,9 +8,8 @@ import net.minecraft.network.codec.StreamCodec
 
 /**
  * Packet envoyé au serveur afin d'indiquer qui gère le double saut du joueur. Envoyé à la connexion,
- * une fois le double saut côté client autorisé par
- * [fr.herobrine.network.mods.ClientboundHerobrineTweaksHandshakePacket], puis à chaque changement
- * de l'option. Tant qu'il n'a rien reçu, le serveur gère lui-même le double saut.
+ * si le serveur écoute ce channel, puis à chaque changement de l'option. Tant qu'il n'a rien reçu,
+ * le serveur gère lui-même le double saut.
  *
  * @property clientSide `true` si le client gère lui-même le double saut, `false` s'il le laisse au serveur
  */
